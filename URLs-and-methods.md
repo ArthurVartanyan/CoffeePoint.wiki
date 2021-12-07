@@ -1,9 +1,9 @@
 # CoffeePlaceController
 
-POST - /api/coffee-places - request body `CreateCoffeePlaceDTO` (returns ID)
+POST - _/api/coffee-places_ - request body `CreateCoffeePlaceDTO` (returns ID)
 
-GET - /api/coffee-places/{id} (returns ID)
+GET - _/api/coffee-places/{id}_ (returns ID)
 
-DELETE - /api/coffee-places/{id} (returns nothing)
+DELETE - _/api/coffee-places/{id}_ (returns nothing)
 
 `CreateCoffeePlaceDTO { placeName, latitude, longitude, aboutPlace }`
