@@ -1,4 +1,4 @@
-# CoffeePlaceController:
+# CoffeePlaceController
 
 POST - /api/coffee-places - request body `CreateCoffeePlaceDTO` (returns ID)
 
