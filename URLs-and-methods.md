@@ -7,3 +7,14 @@ GET - _/api/coffee-places/{id}_ (returns ID)
 DELETE - _/api/coffee-places/{id}_ (returns nothing)
 
 `CreateCoffeePlaceDTO { placeName, latitude, longitude, aboutPlace }`
+
+
+# UserController
+
+POST - _/api/registration_ - request body _RegistrationUserDTO_ (returns UserDTO)
+
+POST - _/api/authentication_ (returns Map<String, String>)
+
+`RegistrationUserDTO{ firstName, lastName, middleName, login, password, checkPassword, userRole}`
+
+`Map<String, String>{ login : jwt_token}`
