@@ -21,4 +21,5 @@ POST - _/api/authentication_ (returns Map<String, String>)
 
 # Other controllers and api
 
-Now `Swagger` has been added to the project. Link: `http://localhost:8085/swagger-ui.html`
+Now `Swagger` has been added to the project. 
+Link: `http://localhost:8085/swagger-ui.html`
