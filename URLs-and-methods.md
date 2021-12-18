@@ -19,6 +19,6 @@ POST - _/api/authentication_ (returns Map<String, String>)
 
 `Map<String, String>{ login : jwt_token}`
 
-# Other controller
+# Other controllers and api
 
 Now a `Swagger` has been added to the project. Link: `http://localhost:8085/swagger-ui.html`
