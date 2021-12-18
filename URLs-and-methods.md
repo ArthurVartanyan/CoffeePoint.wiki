@@ -18,3 +18,7 @@ POST - _/api/authentication_ (returns Map<String, String>)
 `RegistrationUserDTO{ firstName, lastName, middleName, login, password, checkPassword, userRole}`
 
 `Map<String, String>{ login : jwt_token}`
+
+# Other controller
+
+Now a `Swagger` has been added to the project. Link: `http://localhost:8085/swagger-ui.html`
